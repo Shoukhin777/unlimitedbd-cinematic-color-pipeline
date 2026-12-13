@@ -1,0 +1,18 @@
+# UnlimitedBD Cinematic Color Pipeline
+
+> Plan explicit scene-linear EXR and display-referred Rec.709 Blender-to-Resolve color handoffs and detect inconsistent transform chains.
+
+Created and owned by Shoukhin.
+
+- [README](README.md)
+- [Metadata](project-metadata.json)
+- [Core](core.py)
+- [CLI](tool.py)
+- [Tests](test_core.py)
+- [License](LICENSE)
+
+Inputs: Declared source type, source color space, display transform status, working/output space and transform chain.
+
+Outputs: Compatibility gate, explicit issues and a read-only Resolve color-setting observation adapter.
+
+Limits: Does not perform OCIO transforms or grade footage. Color space declarations must be independently verified from media metadata and the actual configuration. Resolve setting keys may be unsupported; null values are not treated as proof. No project settings modified.

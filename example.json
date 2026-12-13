@@ -1,0 +1,11 @@
+{
+  "source_format": "exr",
+  "source_space": "scene-linear-rec709",
+  "display_transform_applied": false,
+  "working_space": "davinci-wide-gamut-intermediate",
+  "output_space": "rec709-gamma24",
+  "transforms": [
+    "input-to-working",
+    "working-to-output"
+  ]
+}
